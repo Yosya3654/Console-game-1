@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\bin\Debug\net8.0\RPGame.exe
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\bin\Debug\net8.0\RPGame.deps.json
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\bin\Debug\net8.0\RPGame.runtimeconfig.json
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\bin\Debug\net8.0\RPGame.dll
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\bin\Debug\net8.0\RPGame.pdb
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.AssemblyInfo.cs
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.dll
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\refint\RPGame.dll
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.pdb
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\RPGame.genruntimeconfig.cache
+C:\Users\user\Desktop\Vladislav11\RPGame\RPGame\obj\Debug\net8.0\ref\RPGame.dll
